@@ -1,0 +1,25 @@
+{
+  "School-Name" : "Sadat school",
+  "Students" : [ {
+    "full-name" : "ahmed",
+    "full-age" : 33,
+    "Student-address" : {
+      "country" : "egypt",
+      "city" : "Sadat"
+    }
+  }, {
+    "full-name" : "ali",
+    "full-age" : 22,
+    "Student-address" : {
+      "country" : "egypt",
+      "city" : "Sadat"
+    }
+  }, {
+    "full-name" : "sara",
+    "full-age" : 23,
+    "Student-address" : {
+      "country" : "egypt",
+      "city" : "sadat"
+    }
+  } ]
+}
